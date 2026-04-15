@@ -1,0 +1,25 @@
+.topbar {
+  padding: 15px;
+  border-bottom: 1px solid #222;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.title {
+  font-size: 14px;
+  color: #aaa;
+}
+
+.input {
+  background: #222;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  color: white;
+  width: 250px;
+}
+
+.input:focus {
+  outline: 2px solid orange;
+}
